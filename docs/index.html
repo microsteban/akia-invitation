@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>You're Invited! · A First Birthday Celebration</title>
+  <meta name="description" content="You're invited to a sweet first birthday celebration! View the party details and RSVP.">
+  <meta name="theme-color" content="#fbe3e8">
+  <meta property="og:title" content="You're Invited to a First Birthday Party!">
+  <meta property="og:description" content="Celebrating one sweet year. Tap to open your invitation and RSVP.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 52'%3E%3Cpath d='M20 1C31 1 39 10 39 21.5 39 34 29 44.5 20 46.5 11 44.5 1 34 1 21.5 1 10 9 1 20 1Z' fill='%23e899a8'/%3E%3Cpath d='M16.5 46.2h7L20 51z' fill='%23d26f86'/%3E%3Cellipse cx='12.5' cy='14' rx='4' ry='7.5' transform='rotate(-25 12.5 14)' fill='%23fff' opacity='.6'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Fredoka:wght@500;600&family=Quicksand:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="js/config.js"></script>
+</head>
+<body class="is-locked">
+
+  <!-- ===== Reusable illustrations (SVG sprite) ===== -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <symbol id="balloon-body" viewBox="0 0 40 52">
+        <path d="M20 1C31 1 39 10 39 21.5 39 34 29 44.5 20 46.5 11 44.5 1 34 1 21.5 1 10 9 1 20 1Z" fill="currentColor"/>
+        <path d="M16.5 46.2h7L20 51z" fill="currentColor"/>
+        <ellipse cx="12.5" cy="14" rx="4" ry="7.5" transform="rotate(-25 12.5 14)" fill="#fff" opacity=".55"/>
+      </symbol>
+      <symbol id="balloon" viewBox="0 0 40 80">
+        <use href="#balloon-body" width="40" height="52"/>
+        <path d="M20 51c-4 6 4 10 0 16s4 9 0 13" fill="none" stroke="#cfa75e" stroke-width="1.2" opacity=".7"/>
+      </symbol>
+      <symbol id="star" viewBox="0 0 24 24">
+        <path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5-4.8-4.6 6.6-.9z" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+      </symbol>
+      <symbol id="sparkle" viewBox="0 0 24 24">
+        <path d="M12 1c.8 5.6 2.6 9.2 11 11-8.4 1.8-10.2 5.4-11 11-.8-5.6-2.6-9.2-11-11 8.4-1.8 10.2-5.4 11-11z" fill="currentColor"/>
+      </symbol>
+      <symbol id="heart" viewBox="0 0 24 24">
+        <path d="M12 21s-7.5-4.6-9.6-9.3C.9 8.3 3 4.5 6.6 4.5c2.1 0 3.6 1.1 4.4 2.6.8-1.5 2.3-2.6 4.4-2.6 3.6 0 5.7 3.8 4.2 7.2C19.5 16.4 12 21 12 21z" fill="currentColor"/>
+      </symbol>
+      <symbol id="bow" viewBox="0 0 48 34">
+        <path d="M22 18 14 32l5-1.2L23 33z M26 18l8 14-5-1.2L25 33z" fill="currentColor" opacity=".85"/>
+        <path d="M24 16C16 3 3 1 2 10s12 13 22 6z M24 16C32 3 45 1 46 10s-12 13-22 6z" fill="currentColor"/>
+        <path d="M24 16C18 8 9 6 8 10.5s8 7 16 5.5z M24 16c6-8 15-10 16-5.5S32 17.5 24 16z" fill="#fff" opacity=".22"/>
+        <circle cx="24" cy="16" r="4.6" fill="currentColor"/>
+        <circle cx="22.6" cy="14.6" r="1.6" fill="#fff" opacity=".45"/>
+      </symbol>
+      <symbol id="cloud" viewBox="0 0 64 34">
+        <path d="M16 32h34a10 10 0 0 0 1.5-19.9A14 14 0 0 0 25.2 8 10 10 0 0 0 13.6 16 8 8 0 0 0 16 32z" fill="currentColor"/>
+      </symbol>
+      <symbol id="butterfly" viewBox="0 0 40 32">
+        <ellipse cx="11" cy="11" rx="10" ry="9" transform="rotate(-20 11 11)" fill="currentColor"/>
+        <ellipse cx="29" cy="11" rx="10" ry="9" transform="rotate(20 29 11)" fill="currentColor"/>
+        <ellipse cx="13" cy="23" rx="7" ry="6" transform="rotate(25 13 23)" fill="currentColor" opacity=".8"/>
+        <ellipse cx="27" cy="23" rx="7" ry="6" transform="rotate(-25 27 23)" fill="currentColor" opacity=".8"/>
+        <rect x="18.6" y="6" width="2.8" height="22" rx="1.4" fill="#8a5a66"/>
+        <path d="M19.5 7c-1-3-3-4.5-5-5M20.5 7c1-3 3-4.5 5-5" stroke="#8a5a66" stroke-width="1" fill="none" stroke-linecap="round"/>
+      </symbol>
+      <symbol id="flower" viewBox="0 0 32 32">
+        <g fill="currentColor"><circle cx="16" cy="8" r="6"/><circle cx="23.6" cy="13.5" r="6"/><circle cx="20.7" cy="22.5" r="6"/><circle cx="11.3" cy="22.5" r="6"/><circle cx="8.4" cy="13.5" r="6"/></g>
+        <circle cx="16" cy="16" r="4.5" fill="#f3d58a"/>
+      </symbol>
+      <symbol id="bear-face" viewBox="0 0 120 112">
+        <circle cx="24" cy="30" r="20" fill="#d9a882"/><circle cx="96" cy="30" r="20" fill="#d9a882"/>
+        <circle cx="24" cy="30" r="11" fill="#f5c9c6"/><circle cx="96" cy="30" r="11" fill="#f5c9c6"/>
+        <circle cx="60" cy="64" r="46" fill="#dfb08b"/>
+        <ellipse cx="60" cy="80" rx="21" ry="16" fill="#f7e5d3"/>
+        <ellipse cx="60" cy="72.5" rx="7.5" ry="5.2" fill="#5b3a31"/>
+        <path d="M60 77.5v5.5M52 84q8 7 16 0" stroke="#5b3a31" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+        <circle cx="41" cy="58" r="5.4" fill="#3f2a23"/><circle cx="79" cy="58" r="5.4" fill="#3f2a23"/>
+        <circle cx="42.8" cy="56.2" r="1.8" fill="#fff"/><circle cx="80.8" cy="56.2" r="1.8" fill="#fff"/>
+        <ellipse cx="31" cy="77" rx="8.5" ry="5.5" fill="#f19fb2" opacity=".6"/><ellipse cx="89" cy="77" rx="8.5" ry="5.5" fill="#f19fb2" opacity=".6"/>
+      </symbol>
+
+      <!-- line icons -->
+      <symbol id="i-calendar" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="3.5"/><path d="M3 10h18M8 3v4M16 3v4"/><path d="M12 13.6c.5-.9 2.4-.9 2.4.6 0 1.3-2.4 2.6-2.4 2.6s-2.4-1.3-2.4-2.6c0-1.5 1.9-1.5 2.4-.6z" fill="currentColor" stroke-width="1"/></g></symbol>
+      <symbol id="i-clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.2 2"/></g></symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.6"/></g></symbol>
+      <symbol id="i-dress" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 2.5l1 4.5-4.5 13.5h13L14 7l1-4.5"/><path d="M10 7h4M8.3 14.5c2.4 1 5 1 7.4 0"/></g></symbol>
+      <symbol id="i-crown" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 18 3 7.5l5 4 4-6.5 4 6.5 5-4L20 18z"/><path d="M4 21h16"/></g></symbol>
+      <symbol id="i-note" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5l1.6 3.4 3.7.5-2.7 2.6.7 3.7L12 12l-3.3 1.7.7-3.7-2.7-2.6 3.7-.5z"/><path d="M5 17.5h14M7 21h10"/></g></symbol>
+      <symbol id="i-cake" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 21h17M5 21v-7a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v7"/><path d="M5 16c2.3 1.4 4.6 1.4 7 0s4.7-1.4 7 0M12 12V8.5"/><path d="M12 6c-1-1-.2-2.4.1-3.5.9.9 1.7 2.2-.1 3.5z" fill="currentColor"/></g></symbol>
+      <symbol id="i-music" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l11-2v13"/><circle cx="6.5" cy="18" r="2.5" fill="currentColor"/><circle cx="17.5" cy="16" r="2.5" fill="currentColor"/></g></symbol>
+      <symbol id="i-pause" viewBox="0 0 24 24"><g fill="currentColor"><rect x="6" y="5" width="4" height="14" rx="1.5"/><rect x="14" y="5" width="4" height="14" rx="1.5"/></g></symbol>
+      <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+      <symbol id="i-left" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="i-right" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="i-copy" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="12" rx="2.5"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></g></symbol>
+      <symbol id="i-cloud-sad" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18h10a4 4 0 0 0 .6-8 6 6 0 0 0-11.3-1A4.5 4.5 0 0 0 7 18z"/><path d="M10 21v.01M14 21v.01"/></g></symbol>
+    </defs>
+  </svg>
+
+  <!-- ===== Envelope intro ===== -->
+  <div class="intro" id="intro">
+    <div class="intro__decor" aria-hidden="true">
+      <svg class="intro__d intro__d--1"><use href="#balloon"/></svg>
+      <svg class="intro__d intro__d--2"><use href="#balloon"/></svg>
+      <svg class="intro__d intro__d--3"><use href="#star"/></svg>
+      <svg class="intro__d intro__d--4"><use href="#heart"/></svg>
+      <svg class="intro__d intro__d--5"><use href="#cloud"/></svg>
+      <svg class="intro__d intro__d--6"><use href="#sparkle"/></svg>
+    </div>
+    <p class="intro__eyebrow">A special delivery for you</p>
+    <button type="button" class="envelope" id="envelope" aria-label="Open your birthday invitation">
+      <span class="envelope__back"></span>
+      <span class="envelope__card">
+        <span class="envelope__card-small">You're invited!</span>
+        <span class="envelope__card-name" data-bind="celebrant.name">Akia</span>
+        <span class="envelope__card-small">First Birthday Party</span>
+      </span>
+      <span class="envelope__pocket"></span>
+      <span class="envelope__flap"></span>
+      <span class="envelope__seal"><svg><use href="#heart"/></svg></span>
+    </button>
+    <p class="intro__hint">Tap the envelope to open</p>
+    <button type="button" class="intro__skip" id="intro-skip">Skip</button>
+  </div>
+
+  <canvas id="confetti" class="confetti" aria-hidden="true"></canvas>
+  <div class="sky" id="sky" aria-hidden="true"></div>
+
+  <main id="main">
+    <!-- ===== Hero / invitation card ===== -->
+    <section class="hero" id="top">
+      <article class="invite-card">
+        <svg class="corner corner--tl" aria-hidden="true"><use href="#bow"/></svg>
+        <svg class="corner corner--br" aria-hidden="true"><use href="#flower"/></svg>
+        <svg class="corner corner--tr" aria-hidden="true"><use href="#butterfly"/></svg>
+
+        <div class="invite-card__art">
+          <svg class="centerpiece" viewBox="0 0 400 360" role="img" aria-label="A teddy bear holding pink balloons beside a first birthday cake">
+            <defs>
+              <radialGradient id="g-glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#fff" stop-opacity=".95"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+              <linearGradient id="g-cake" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf5"/><stop offset="1" stop-color="#fde6e6"/></linearGradient>
+              <linearGradient id="g-gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6e2a8"/><stop offset=".5" stop-color="#e0bd72"/><stop offset="1" stop-color="#c39548"/></linearGradient>
+              <radialGradient id="g-fur" cx="42%" cy="35%" r="70%"><stop offset="0" stop-color="#ebc3a0"/><stop offset="1" stop-color="#cf9a73"/></radialGradient>
+            </defs>
+            <circle cx="200" cy="190" r="175" fill="url(#g-glow)"/>
+            <ellipse cx="205" cy="340" rx="175" ry="11" fill="#e899a8" opacity=".22"/>
+
+            <g class="cp-twinkle">
+              <use href="#sparkle" x="40" y="70" width="18" height="18" style="color:#e0bd72"/>
+              <use href="#star" x="330" y="60" width="20" height="20" style="color:#f1cf83"/>
+              <use href="#sparkle" x="355" y="150" width="14" height="14" style="color:#e899a8"/>
+              <use href="#heart" x="26" y="200" width="18" height="18" style="color:#f4b6c2"/>
+              <use href="#star" x="300" y="22" width="12" height="12" style="color:#e899a8"/>
+            </g>
+
+            <!-- balloon strings -->
+            <g fill="none" stroke="#cfa75e" stroke-width="1.4" opacity=".85">
+              <path d="M150 128C160 170 168 200 179 237"/>
+              <path d="M205 104C198 150 186 200 179 237"/>
+              <path d="M252 132C226 170 196 205 179 237"/>
+            </g>
+            <g class="cp-balloons">
+              <use class="cp-b cp-b1" href="#balloon-body" x="120" y="50" width="60" height="78" style="color:#f2a9b8"/>
+              <use class="cp-b cp-b2" href="#balloon-body" x="175" y="26" width="60" height="78" style="color:#e8c27c"/>
+              <use class="cp-b cp-b3" href="#balloon-body" x="222" y="54" width="60" height="78" style="color:#f8cfd6"/>
+              <text x="205" y="77" text-anchor="middle" font-family="Fredoka, sans-serif" font-weight="600" font-size="34" fill="#fff">1</text>
+            </g>
+
+            <!-- teddy bear -->
+            <g class="cp-bear">
+              <ellipse cx="72" cy="284" rx="15" ry="26" transform="rotate(28 72 284)" fill="url(#g-fur)"/>
+              <ellipse cx="118" cy="292" rx="54" ry="46" fill="url(#g-fur)"/>
+              <ellipse cx="118" cy="298" rx="33" ry="29" fill="#f7e5d3"/>
+              <use href="#heart" x="106" y="286" width="24" height="24" style="color:#f2a9b8"/>
+              <circle cx="84" cy="326" r="20" fill="url(#g-fur)"/><circle cx="152" cy="326" r="20" fill="url(#g-fur)"/>
+              <circle cx="84" cy="328" r="11" fill="#f5c9c6"/><circle cx="152" cy="328" r="11" fill="#f5c9c6"/>
+              <g class="cp-arm">
+                <ellipse cx="162" cy="258" rx="14" ry="28" transform="rotate(40 162 258)" fill="url(#g-fur)"/>
+                <circle cx="179" cy="238" r="9" fill="#ebc3a0"/>
+              </g>
+              <circle cx="78" cy="166" r="21" fill="#d9a882"/><circle cx="158" cy="166" r="21" fill="#d9a882"/>
+              <circle cx="78" cy="166" r="12" fill="#f5c9c6"/><circle cx="158" cy="166" r="12" fill="#f5c9c6"/>
+              <circle cx="118" cy="205" r="50" fill="url(#g-fur)"/>
+              <ellipse cx="118" cy="222" rx="22" ry="16" fill="#f7e5d3"/>
+              <ellipse cx="118" cy="214" rx="8" ry="5.5" fill="#5b3a31"/>
+              <path d="M118 219.5v5.5M110 226q8 7 16 0" stroke="#5b3a31" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+              <g class="cp-eyes">
+                <circle cx="98" cy="198" r="5.5" fill="#3f2a23"/><circle cx="138" cy="198" r="5.5" fill="#3f2a23"/>
+                <circle cx="100" cy="196" r="1.9" fill="#fff"/><circle cx="140" cy="196" r="1.9" fill="#fff"/>
+              </g>
+              <ellipse cx="88" cy="219" rx="9" ry="6" fill="#f19fb2" opacity=".6"/><ellipse cx="148" cy="219" rx="9" ry="6" fill="#f19fb2" opacity=".6"/>
+              <use href="#bow" x="132" y="140" width="46" height="33" style="color:#e57f97"/>
+            </g>
+
+            <!-- cake -->
+            <g class="cp-cake">
+              <ellipse cx="292" cy="335" rx="80" ry="9" fill="#fff" stroke="url(#g-gold)" stroke-width="2"/>
+              <rect x="226" y="272" width="132" height="62" rx="12" fill="url(#g-cake)"/>
+              <path d="M226 284q0-12 12-12h108q12 0 12 12v6q-8 10-14 0q-8 14-16 0q-8 10-16 0q-8 16-18 0q-8 10-16 0q-8 14-16 0q-8 10-16 0q-10 12-20 0z" fill="#f6b8c4"/>
+              <g fill="url(#g-gold)"><circle cx="242" cy="318" r="3"/><circle cx="262" cy="318" r="3"/><circle cx="282" cy="318" r="3"/><circle cx="302" cy="318" r="3"/><circle cx="322" cy="318" r="3"/><circle cx="342" cy="318" r="3"/></g>
+              <g fill="#f19fb2"><circle cx="252" cy="304" r="2.2"/><circle cx="292" cy="306" r="2.2"/><circle cx="332" cy="303" r="2.2"/></g>
+              <rect x="250" y="226" width="84" height="48" rx="10" fill="url(#g-cake)"/>
+              <path d="M250 238q0-12 12-12h60q12 0 12 12v5q-7 10-14 0q-7 12-14 0q-7 9-14 0q-7 13-14 0q-7 10-14 0q-7 12-14 0z" fill="#f2a9b8"/>
+              <use href="#heart" x="282" y="252" width="20" height="20" style="color:#e57f97"/>
+              <path d="M288 226V187l-6 4v-8l9-6h6v49z" fill="url(#g-gold)"/>
+              <path d="M291.5 180v-8" stroke="#6b4a3a" stroke-width="1.6" stroke-linecap="round"/>
+              <g class="cp-flame">
+                <path d="M291.5 150c5 7 7.5 11 7.5 14.5a7.5 7.5 0 0 1-15 0c0-3.5 2.5-7.5 7.5-14.5z" fill="#ffc66b"/>
+                <path d="M291.5 158c2.5 3.5 3.6 5.6 3.6 7.3a3.6 3.6 0 0 1-7.2 0c0-1.7 1.1-3.8 3.6-7.3z" fill="#fff3c4"/>
+              </g>
+            </g>
+          </svg>
+        </div>
+
+        <div class="invite-card__text">
+          <p class="eyebrow"><svg class="eyebrow__ico" aria-hidden="true"><use href="#sparkle"/></svg> <span data-bind="headline">You're Invited!</span> <svg class="eyebrow__ico" aria-hidden="true"><use href="#sparkle"/></svg></p>
+          <h1 class="hero__title">
+            <span class="hero__to">to celebrate</span>
+            <span class="hero__name" data-bind="celebrant.name">Akia</span>
+          </h1>
+          <p class="ribbon"><span data-bind="tagline">My First Birthday!</span></p>
+          <p class="hero__sub" data-bind="subTagline">Celebrating One Sweet Year</p>
+          <p class="hero__msg" data-bind="invitationMessage"></p>
+
+          <ul class="facts">
+            <li class="fact"><span class="fact__ico"><svg><use href="#i-calendar"/></svg></span><span><small>Date</small><strong data-bind="$.dateLong"></strong></span></li>
+            <li class="fact"><span class="fact__ico"><svg><use href="#i-clock"/></svg></span><span><small>Time</small><strong data-bind="$.timeRange"></strong></span></li>
+            <li class="fact"><span class="fact__ico"><svg><use href="#i-pin"/></svg></span><span><small>Venue</small><strong data-bind="venue.name"></strong></span></li>
+          </ul>
+
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#rsvp">RSVP Now <svg class="btn__ico" aria-hidden="true"><use href="#heart"/></svg></a>
+            <a class="btn btn--ghost" href="#details">Party Details</a>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- ===== Countdown ===== -->
+    <section class="section section--tight" id="countdown" aria-labelledby="countdown-title">
+      <div class="container">
+        <div class="countdown card reveal">
+          <h2 class="countdown__title" id="countdown-title">The countdown to cake is on!</h2>
+          <div class="countdown__grid" id="countdown-grid" role="timer" aria-live="off">
+            <div class="cd"><span class="cd__num" data-cd="days">00</span><span class="cd__label">Days</span></div>
+            <div class="cd"><span class="cd__num" data-cd="hours">00</span><span class="cd__label">Hours</span></div>
+            <div class="cd"><span class="cd__num" data-cd="minutes">00</span><span class="cd__label">Minutes</span></div>
+            <div class="cd"><span class="cd__num" data-cd="seconds">00</span><span class="cd__label">Seconds</span></div>
+          </div>
+          <p class="countdown__done" id="countdown-done" hidden></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Details ===== -->
+    <section class="section" id="details" aria-labelledby="details-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-head__eyebrow">The sweet details</p>
+          <h2 class="section-head__title" id="details-title">Party Details</h2>
+          <svg class="section-head__deco" aria-hidden="true"><use href="#bow"/></svg>
+        </header>
+
+        <div class="details-grid">
+          <article class="detail card reveal">
+            <span class="detail__ico"><svg><use href="#i-crown"/></svg></span>
+            <h3 class="detail__label">Birthday Star</h3>
+            <p class="detail__value detail__value--script" data-bind="celebrant.fullName"></p>
+            <p class="detail__sub">is turning <strong data-bind="celebrant.turning"></strong>!</p>
+          </article>
+          <article class="detail card reveal">
+            <span class="detail__ico"><svg><use href="#i-calendar"/></svg></span>
+            <h3 class="detail__label">Date</h3>
+            <p class="detail__value" data-bind="$.dateLong"></p>
+            <p class="detail__sub" data-bind="$.rsvpBy"></p>
+          </article>
+          <article class="detail card reveal">
+            <span class="detail__ico"><svg><use href="#i-clock"/></svg></span>
+            <h3 class="detail__label">Time</h3>
+            <p class="detail__value" data-bind="$.timeRange"></p>
+            <p class="detail__sub">Party starts at <span data-bind="$.startTime"></span></p>
+          </article>
+          <article class="detail card reveal">
+            <span class="detail__ico"><svg><use href="#i-pin"/></svg></span>
+            <h3 class="detail__label">Venue</h3>
+            <p class="detail__value" data-bind="venue.name"></p>
+            <p class="detail__sub" data-bind="venue.address"></p>
+            <a class="link" href="#location">See map &amp; directions</a>
+          </article>
+          <article class="detail card reveal">
+            <span class="detail__ico"><svg><use href="#i-dress"/></svg></span>
+            <h3 class="detail__label">Dress Code</h3>
+            <p class="detail__value" data-bind="dressCode.title"></p>
+            <p class="detail__sub" data-bind="dressCode.description"></p>
+            <div class="swatches" aria-hidden="true"><span style="background:var(--blush)"></span><span style="background:var(--babyPink)"></span><span style="background:var(--cream)"></span><span style="background:#fff"></span><span style="background:var(--gold)"></span></div>
+          </article>
+          <article class="detail detail--wide card reveal" id="reminders-card">
+            <span class="detail__ico"><svg><use href="#i-note"/></svg></span>
+            <h3 class="detail__label">Little Reminders</h3>
+            <ul class="reminders" id="reminders"></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Gallery ===== -->
+    <section class="section section--pink" id="gallery" aria-labelledby="gallery-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-head__eyebrow">Twelve months of cuteness</p>
+          <h2 class="section-head__title" id="gallery-title">My Sweet First Year</h2>
+          <svg class="section-head__deco" aria-hidden="true"><use href="#heart"/></svg>
+        </header>
+        <div class="gallery" id="gallery-list"></div>
+        <p class="gallery__hint">Tap a photo to see it bigger</p>
+      </div>
+    </section>
+
+    <!-- ===== Birthday letter ===== -->
+    <section class="section" id="message" aria-labelledby="letter-title">
+      <div class="container container--narrow">
+        <article class="letter reveal">
+          <svg class="letter__bf letter__bf--1" aria-hidden="true"><use href="#butterfly"/></svg>
+          <svg class="letter__bf letter__bf--2" aria-hidden="true"><use href="#butterfly"/></svg>
+          <svg class="letter__bow" aria-hidden="true"><use href="#bow"/></svg>
+          <h2 class="letter__title" id="letter-title" data-bind="letter.title"></h2>
+          <div class="letter__body" id="letter-body"></div>
+          <p class="letter__sig" data-bind="letter.signature"></p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== Location ===== -->
+    <section class="section section--pink" id="location" aria-labelledby="location-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-head__eyebrow">Find your way to the party</p>
+          <h2 class="section-head__title" id="location-title">Location</h2>
+          <svg class="section-head__deco" aria-hidden="true"><use href="#i-pin"/></svg>
+        </header>
+        <div class="location card reveal">
+          <div class="location__map" id="map-wrap">
+            <div class="location__map-ph"><svg><use href="#i-pin"/></svg><span>Loading map…</span></div>
+          </div>
+          <div class="location__info">
+            <h3 class="location__name" data-bind="venue.name"></h3>
+            <p class="location__addr" data-bind="venue.address"></p>
+            <p class="location__notes" data-bind="venue.notes"></p>
+            <div class="location__actions">
+              <a class="btn btn--primary btn--sm" id="dir-google" target="_blank" rel="noopener">Google Maps</a>
+              <a class="btn btn--ghost btn--sm" id="dir-waze" target="_blank" rel="noopener">Waze</a>
+              <a class="btn btn--ghost btn--sm" id="dir-apple" target="_blank" rel="noopener">Apple Maps</a>
+              <button type="button" class="btn btn--ghost btn--sm" id="copy-addr"><svg class="btn__ico" aria-hidden="true"><use href="#i-copy"/></svg> <span>Copy address</span></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== RSVP ===== -->
+    <section class="section" id="rsvp" aria-labelledby="rsvp-title">
+      <div class="container container--narrow">
+        <header class="section-head reveal">
+          <p class="section-head__eyebrow">Will you celebrate with us?</p>
+          <h2 class="section-head__title" id="rsvp-title">RSVP</h2>
+          <p class="section-head__sub" data-bind="$.rsvpBy"></p>
+        </header>
+
+        <div class="rsvp card reveal">
+          <div class="demo-note" id="demo-note" hidden>
+            Preview mode: answers are saved only in this browser. Connect your Google Sheet in js/config.js to collect real RSVPs.
+          </div>
+
+          <form class="rsvp-form" id="rsvp-form" novalidate>
+            <div class="field">
+              <label class="field__label" for="f-name">Your full name</label>
+              <input class="input" id="f-name" name="name" type="text" autocomplete="name" maxlength="80" required placeholder="e.g. Maria Santos" autocapitalize="words">
+              <p class="field__err" id="err-name" hidden></p>
+            </div>
+
+            <fieldset class="field">
+              <legend class="field__label">Will you be joining us?</legend>
+              <div class="choices">
+                <label class="choice">
+                  <input type="radio" name="attending" value="yes" required>
+                  <span class="choice__box">
+                    <svg class="choice__ico" aria-hidden="true"><use href="#heart"/></svg>
+                    <span class="choice__title">Yes, we'll be there!</span>
+                    <span class="choice__sub">Can't wait to celebrate</span>
+                  </span>
+                </label>
+                <label class="choice choice--no">
+                  <input type="radio" name="attending" value="no">
+                  <span class="choice__box">
+                    <svg class="choice__ico" aria-hidden="true"><use href="#i-cloud-sad"/></svg>
+                    <span class="choice__title">Sorry, we can't make it</span>
+                    <span class="choice__sub">Sending love from afar</span>
+                  </span>
+                </label>
+              </div>
+              <p class="field__err" id="err-attending" hidden></p>
+            </fieldset>
+
+            <div class="field" id="guests-field">
+              <label class="field__label" for="f-guests">Number of attendees <span class="field__hint">(including you)</span></label>
+              <div class="stepper">
+                <button type="button" class="stepper__btn" data-step="-1" aria-label="One fewer guest">−</button>
+                <input class="stepper__input" id="f-guests" name="guests" type="number" inputmode="numeric" min="1" value="1">
+                <button type="button" class="stepper__btn" data-step="1" aria-label="One more guest">+</button>
+              </div>
+              <p class="field__err" id="err-guests" hidden></p>
+            </div>
+
+            <div class="field">
+              <label class="field__label" for="f-message">Birthday wishes for <span data-bind="celebrant.name"></span> <span class="field__hint">(optional)</span></label>
+              <textarea class="input input--area" id="f-message" name="message" rows="4" maxlength="500" placeholder="Write a sweet message…"></textarea>
+              <p class="field__count"><span id="msg-count">0</span>/500</p>
+            </div>
+
+            <!-- spam trap: real guests never see or fill this -->
+            <div class="hp" aria-hidden="true">
+              <label for="f-website">Leave this empty</label>
+              <input id="f-website" name="website" type="text" tabindex="-1" autocomplete="off">
+            </div>
+
+            <p class="form-error" id="form-error" role="alert" hidden></p>
+
+            <button class="btn btn--primary btn--block" type="submit" id="rsvp-submit">
+              <span class="btn__label">Send my RSVP</span>
+              <span class="spinner" aria-hidden="true"></span>
+            </button>
+          </form>
+
+          <div class="thanks" id="thanks" hidden tabindex="-1">
+            <div class="thanks__art" aria-hidden="true">
+              <svg class="thanks__bear"><use href="#bear-face"/></svg>
+              <svg class="thanks__h thanks__h--1"><use href="#heart"/></svg>
+              <svg class="thanks__h thanks__h--2"><use href="#heart"/></svg>
+              <svg class="thanks__h thanks__h--3"><use href="#sparkle"/></svg>
+            </div>
+            <h3 class="thanks__title" id="thanks-title"></h3>
+            <p class="thanks__text" id="thanks-text"></p>
+            <div class="thanks__summary" id="thanks-summary"></div>
+            <div class="thanks__actions">
+              <a class="btn btn--primary btn--sm" id="add-cal-google" target="_blank" rel="noopener">Add to Google Calendar</a>
+              <button type="button" class="btn btn--ghost btn--sm" id="add-cal-ics">Add to Apple / Outlook</button>
+              <button type="button" class="btn btn--link" id="rsvp-edit">Need to change your reply?</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <svg class="footer__bear" aria-hidden="true"><use href="#bear-face"/></svg>
+    <p class="footer__line">Made with love for <span data-bind="celebrant.name"></span>'s first birthday</p>
+    <p class="footer__hosts">Hosted by <span data-bind="hosts"></span></p>
+  </footer>
+
+  <!-- floating controls -->
+  <button type="button" class="music-btn" id="music-btn" aria-pressed="false" hidden>
+    <span class="music-btn__ico"><svg class="ico-play"><use href="#i-music"/></svg><svg class="ico-pause"><use href="#i-pause"/></svg></span>
+    <span class="music-btn__label">Play music</span>
+    <span class="eq" aria-hidden="true"><i></i><i></i><i></i></span>
+  </button>
+  <a class="rsvp-fab" id="rsvp-fab" href="#rsvp">RSVP <svg aria-hidden="true"><use href="#heart"/></svg></a>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- lightbox -->
+  <dialog class="lightbox" id="lightbox" aria-label="Photo viewer">
+    <button type="button" class="lightbox__close" id="lb-close" aria-label="Close"><svg><use href="#i-close"/></svg></button>
+    <button type="button" class="lightbox__nav lightbox__nav--prev" id="lb-prev" aria-label="Previous photo"><svg><use href="#i-left"/></svg></button>
+    <figure class="lightbox__fig">
+      <div class="lightbox__media" id="lb-media"></div>
+      <figcaption class="lightbox__cap" id="lb-cap"></figcaption>
+    </figure>
+    <button type="button" class="lightbox__nav lightbox__nav--next" id="lb-next" aria-label="Next photo"><svg><use href="#i-right"/></svg></button>
+  </dialog>
+
+  <script src="js/rsvp-api.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
